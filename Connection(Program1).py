@@ -1,3 +1,10 @@
+'''
+PROGRAM 1 ---
+AI BASED CHATBOT THAT ACCEPTS QUESTION FROM USER PROCESSES THEM THROUGH AI MODEL
+& DISPLAYS GENERATED RESPONSE
+
+                                 '''
+
 import os
 from dotenv import load_dotenv
 from langchain_google_genai import ChatGoogleGenerativeAI
